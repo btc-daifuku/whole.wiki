@@ -1,5 +1,5 @@
-サーバレスアーキテクチャ
-* AWS Lambda
-* Google Cloud Functions」
-* IBM Bluemix OpenWhisk
-* Azure Functions
+* サーバレスアーキテクチャ
+* 認証認可
+* 
+* 
+* 
